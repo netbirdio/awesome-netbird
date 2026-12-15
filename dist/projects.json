@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 43,
+  "count": 44,
   "projects": [
     {
       "id": "home-assistant-addon",
@@ -285,6 +285,14 @@
       "author": "n0pashkov",
       "category": "Interfaces",
       "url": "https://github.com/n0pashkov/netbird-tui"
+    },
+    {
+      "id": "pingaling",
+      "name": "pingaling",
+      "description": "iPhone and iPad app that maps NetBird peers and exit nodes and checks them every 5 minutes from a watcher in your own Cloudflare account. Reads NetBird Cloud or a self-hosted server through a read-only Auditor service user. Closed source; free, with a one-time paid upgrade for alerts.",
+      "author": "Three Lucky Stars",
+      "category": "Interfaces",
+      "url": "https://www.threeluckystars.com/pingaling"
     },
     {
       "id": "vortix",
