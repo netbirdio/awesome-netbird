@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 19,
+  "count": 20,
   "content": [
     {
       "id": "xda-home-lab-stack-netbird-migration",
@@ -31,6 +31,15 @@
       "thumbnail": "https://raw.githubusercontent.com/netbirdio/awesome-netbird/main/data/content/thumbnails/konstfish-netbird-reverse-proxy-kubernetes.jpg",
       "publish_date": "2026-02-18",
       "featured": true
+    },
+    {
+      "id": "jean-baez-homelab-no-open-ports",
+      "type": "article",
+      "title": "A homelab with no open ports: self-hosting NetBird on a VPS",
+      "source": "Jean Baez",
+      "url": "https://jeanbaeez.dev/blog/homelab-no-open-ports-netbird/",
+      "thumbnail": "https://raw.githubusercontent.com/netbirdio/awesome-netbird/main/data/content/thumbnails/jean-baez-homelab-no-open-ports.png",
+      "publish_date": "2026-12-11"
     },
     {
       "id": "it-connect-netbird-self-hosted-guide",

@@ -4,12 +4,12 @@
 
 This repository is the source of truth for the community directory on [netbird.io](https://netbird.io). Each entry lives in its own file under [`data/`](data/); the site reads from this repository, so adding an entry here adds it to the website. To submit one, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
-**44 projects** · **19 pieces of content**
+**44 projects** · **20 pieces of content**
 
 ## Contents
 
 - [Projects](#projects) (44)
-- [Content](#content) (19)
+- [Content](#content) (20)
 
 ## Projects
 
@@ -102,6 +102,7 @@ _Community videos, articles, and posts about NetBird. ⭐ marks featured items._
 - **[Deploying the NetBird Reverse Proxy on Kubernetes](https://konst.fish/blog/netbird-reverse-proxy-on-kubernetes)** ⭐ — _by David Fischer_
 - **[I migrated my entire home lab network stack to NetBird because it does the one thing Tailscale can't match](https://www.xda-developers.com/i-migrated-my-entire-home-lab-stack-to-netbird-because-it-does-one-thing-tailscale-cant-match/)** ⭐ — _by XDA Developers_
 - **[5 Lightweight Tailscale Alternatives Worth Running on Your Own Hardware](https://techdigestor.com/5-lightweight-tailscale-alternatives-worth-running-on-your-own-hardware/)** — _by techdigestor_
+- **[A homelab with no open ports: self-hosting NetBird on a VPS](https://jeanbaeez.dev/blog/homelab-no-open-ports-netbird/)** — _by Jean Baez_
 - **[Best.VPN.Ever.](https://blog.serversatho.me/best-vpn-ever/)** — _by ServersatHome_
 - **[I was exposing my home server every time I opened a router port — NetBird fixed it](https://www.makeuseof.com/was-exposing-home-server-every-time-opened-router-port-netbird-fixed/)** — _by MakeUseOf_
 - **[NetBird : un VPN mesh open source et auto-hébergé pour accéder à son réseau à distance](https://www.it-connect.fr/tuto-netbird-vpn-maille-auto-heberge/)** — _by Florian Burnel / IT-Connect_
