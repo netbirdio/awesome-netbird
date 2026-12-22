@@ -1,0 +1,6 @@
+name: fly-netbird-exit
+description: >-
+  Runs a VPN with global exit nodes with fly.io and NetBird
+author: DigitallyRefined
+category: Apps
+url: https://github.com/DigitallyRefined/fly-netbird-exit
