@@ -1,0 +1,7 @@
+name: unbraid
+description: >-
+  unbraid is an open-source Android VPN client that routes apps through different VPN connections while retaining NetBird network access.
+  Experimental support includes NetBird Cloud, self-hosted servers and exit nodes.
+author: Quiet Crafts
+category: Apps
+url: https://github.com/quiet-crafts/unbraid
