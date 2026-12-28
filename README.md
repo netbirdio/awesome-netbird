@@ -63,7 +63,7 @@ _View or drive NetBird — CLIs, dashboards, and exporters._
 
 - **[netbird-exporter](https://github.com/gocloudio/netbird-exporter)** — A Prometheus exporter that surfaces NetBird peer connection status, latency, and traffic metrics for your dashboards. _by gocloudio_
 - **[netbird-tui](https://github.com/n0pashkov/netbird-tui)** — A terminal UI for the local NetBird daemon that uses the daemon gRPC socket for keyboard-driven monitoring and management of peers, routes, DNS, and more. _by n0pashkov_
-- **[pingaling](https://www.threeluckystars.com/pingaling)** — iPhone and iPad app that maps NetBird peers and exit nodes and checks them every 5 minutes from a watcher in your own Cloudflare account. Reads NetBird Cloud or a self-hosted server through a read-only Auditor service user. Closed source; free, with a one-time paid upgrade for alerts. _by Three Lucky Stars_
+- **[pingaling](https://www.threeluckystars.com/pingaling)** — iPhone and iPad app that maps NetBird peers and exit nodes and checks them every 5 minutes from your own Cloudflare account. Reads NetBird Cloud or self-hosted, read-only. The app is closed source; its watcher, server helper and push relay are open source (AGPL). Free, with a one-time paid upgrade for alerts. _by Three Lucky Stars_
 - **[Vortix](https://github.com/Harry-kp/vortix)** — A terminal UI for macOS and Linux that runs NetBird alongside your own WireGuard and OpenVPN tunnels, with live traffic stats, DNS and IPv6 leak checks, and a kill switch. _by Harry-kp_
 
 ### Tools
