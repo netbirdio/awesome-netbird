@@ -4,11 +4,11 @@
 
 This repository is the source of truth for the community directory on [netbird.io](https://netbird.io). Each entry lives in its own file under [`data/`](data/); the site reads from this repository, so adding an entry here adds it to the website. To submit one, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
-**45 projects** · **20 pieces of content**
+**46 projects** · **20 pieces of content**
 
 ## Contents
 
-- [Projects](#projects) (45)
+- [Projects](#projects) (46)
 - [Content](#content) (20)
 
 ## Projects
@@ -57,6 +57,7 @@ _Plug NetBird into another tool or platform._
 - **[netbird-traefik](https://github.com/yblis/netbird-traefik)** — Run NetBird behind a Traefik reverse proxy using Traefik labels, without changing your existing stack. _by yblis_
 - **[NetDesk](https://github.com/yblis/NetDesk)** — A Chrome extension that adds one-click RustDesk remote access (desktop, terminal, file transfer) right inside the NetBird dashboard. _by yblis_
 - **[Nuticast](https://nuticast.com)** — Mac menu-bar app that keeps Xcode wireless debugging working when an iPhone leaves the local network, by bridging Apple's device discovery over a NetBird network. _by webwarrior06_
+- **[Remotr](https://remotr.app/)** — Native RDP server for macOS with built-in NetBird support. Connect to your Mac from Windows using Remote Desktop over your NetBird network, without a separate NetBird installation on the Mac. NetBird integration is available with a paid Remotr license. _by bckim_
 
 ### Interfaces
 

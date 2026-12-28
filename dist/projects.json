@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 45,
+  "count": 46,
   "projects": [
     {
       "id": "home-assistant-addon",
@@ -277,6 +277,14 @@
       "author": "webwarrior06",
       "category": "Extensions",
       "url": "https://nuticast.com"
+    },
+    {
+      "id": "remotr",
+      "name": "Remotr",
+      "description": "Native RDP server for macOS with built-in NetBird support. Connect to your Mac from Windows using Remote Desktop over your NetBird network, without a separate NetBird installation on the Mac. NetBird integration is available with a paid Remotr license.",
+      "author": "bckim",
+      "category": "Extensions",
+      "url": "https://remotr.app/"
     },
     {
       "id": "netbird-exporter",
