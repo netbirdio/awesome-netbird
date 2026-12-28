@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 44,
+  "count": 45,
   "projects": [
     {
       "id": "home-assistant-addon",
@@ -118,6 +118,14 @@
       "author": "tarball",
       "category": "Apps",
       "url": "https://aur.archlinux.org/packages/netbird"
+    },
+    {
+      "id": "unbraid",
+      "name": "unbraid",
+      "description": "unbraid is an open-source Android VPN client that routes apps through different VPN connections while retaining NetBird network access. Experimental support includes NetBird Cloud, self-hosted servers and exit nodes.",
+      "author": "Quiet Crafts",
+      "category": "Apps",
+      "url": "https://github.com/quiet-crafts/unbraid"
     },
     {
       "id": "netbird-for-pfsense",

@@ -4,11 +4,11 @@
 
 This repository is the source of truth for the community directory on [netbird.io](https://netbird.io). Each entry lives in its own file under [`data/`](data/); the site reads from this repository, so adding an entry here adds it to the website. To submit one, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
-**44 projects** · **20 pieces of content**
+**45 projects** · **20 pieces of content**
 
 ## Contents
 
-- [Projects](#projects) (44)
+- [Projects](#projects) (45)
 - [Content](#content) (20)
 
 ## Projects
@@ -33,6 +33,7 @@ _Run or deploy NetBird somewhere — images, clients, and devices._
 - **[nanoNetBird](https://github.com/bc547/nanoNetBird)** — Brings the NetBird client to nanoKVM out-of-band management devices, with a single-command install that auto-updates. _by bc547_
 - **[NetBird Dockhand Templates](https://github.com/shaban00/netbird-dockhand)** — Dockhand stack templates for one-click deployment of a self-hosted NetBird control plane: combined server (management, signal, relay, STUN, embedded Dex IdP), dashboard, Postgres, NetBird reverse proxy, CrowdSec, and Caddy with TLS passthrough. Includes a client stack template. _by shaban00_
 - **[NetBird on Arch (AUR)](https://aur.archlinux.org/packages/netbird)** — AUR package that builds and installs the NetBird client from source on Arch Linux, with a prebuilt netbird-bin variant also available. _by tarball_
+- **[unbraid](https://github.com/quiet-crafts/unbraid)** — unbraid is an open-source Android VPN client that routes apps through different VPN connections while retaining NetBird network access. Experimental support includes NetBird Cloud, self-hosted servers and exit nodes. _by Quiet Crafts_
 
 ### Extensions
 
