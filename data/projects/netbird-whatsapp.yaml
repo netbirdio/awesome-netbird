@@ -2,7 +2,8 @@ name: netbird-whatsapp
 description: >-
   Watches the activity log and sends a WhatsApp message when a device or user
   joins, an access rule or route changes, or a router goes offline. One Python
-  file that needs only a read-only Auditor token. Needs an ArabyBot account.
+  file that needs only a read-only Auditor token. Messages are sent through
+  ArabyBot, a paid service.
 author: ArabyBot
 category: Extensions
 url: https://arabybot.com/integrations/netbird?lang=en
