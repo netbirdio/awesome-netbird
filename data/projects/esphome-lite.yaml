@@ -1,0 +1,7 @@
+name: NetBird Lite for ESPHome
+description: >-
+  An ESPHome external component that connects ESP32 devices to NetBird
+  using the netbird-lite ESP-IDF client.
+author: rufuswilson
+category: Extensions
+url: https://github.com/rufuswilson/netbird-lite
